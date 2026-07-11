@@ -1,1 +1,1 @@
-{"mappings":"AAAA","sources":["src/style.css"],"sourcesContent":["h1{\r\n    font-size: 50px;\r\n    color: black;\r\n}"],"names":[],"version":3,"file":"parcel.2cdaf7bc.css.map","sourceRoot":"/__parcel_source_root/"}
+{"mappings":"AAAA;;;;;AAIA","sources":["src/style.css"],"sourcesContent":["h1{\r\n    font-size: 50px;\r\n    color: black;\r\n}\r\np{\r\n    color: aqua;\r\n}"],"names":[],"version":3,"file":"parcel.2cdaf7bc.css.map","sourceRoot":"/__parcel_source_root/"}
